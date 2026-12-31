@@ -1,0 +1,111 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DecorNest | Home Decor Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <div class="logo">DecorNest</div>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#products">Products</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <div class="cart">🛒 Cart (<span id="cart">0</span>)</div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-text">
+            <h1>Make Your Home<br>Beautiful & Stylish</h1>
+            <p>
+                Discover beautiful home decor products
+                to make your space special.
+            </p>
+            <a href="#products" class="btn">Shop Now</a>
+        </div>
+    </section>
+
+    <!-- Categories -->
+    <section class="categories">
+        <h2>Explore Categories</h2>
+
+        <div class="category-box">
+            <div>🪴<h3>Plants</h3></div>
+            <div>🖼️<h3>Wall Art</h3></div>
+            <div>💡<h3>Lighting</h3></div>
+            <div>🏺<h3>Vases</h3></div>
+        </div>
+    </section>
+
+    <!-- Products -->
+    <section class="products" id="products">
+        <h2>Our Popular Products</h2>
+
+        <div class="product-container">
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1490312278390-ab64016e0aa9?w=500"
+                     alt="Decorative plant">
+                <h3>Decorative Plant</h3>
+                <p>₹499</p>
+                <button onclick="addToCart()">Add to Cart</button>
+            </div>
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1578500494198-246f612d3b3d?w=500"
+                     alt="Decorative lamp">
+                <h3>Table Lamp</h3>
+                <p>₹899</p>
+                <button onclick="addToCart()">Add to Cart</button>
+            </div>
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5?w=500"
+                     alt="Wall art">
+                <h3>Wall Art</h3>
+                <p>₹699</p>
+                <button onclick="addToCart()">Add to Cart</button>
+            </div>
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1578749556568-bc2c40e68b61?w=500"
+                     alt="Decorative vase">
+                <h3>Decorative Vase</h3>
+                <p>₹599</p>
+                <button onclick="addToCart()">Add to Cart</button>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- About -->
+    <section class="about" id="about">
+        <h2>About DecorNest</h2>
+        <p>
+            DecorNest brings you beautiful and affordable
+            home decor products. Our goal is to make every
+            home look elegant, comfortable and unique.
+        </p>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <h2>DecorNest</h2>
+        <p>Make every corner beautiful!</p>
+        <p>Email: decornest@gmail.com</p>
+        <p>© 2026 DecorNest. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
